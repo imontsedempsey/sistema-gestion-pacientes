@@ -41,14 +41,14 @@ Este es un sistema desarrollado en Streamlit para la gestión de pacientes en un
 1. Clona este repositorio:
    
    Abre la terminal y ejecuta el siguiente comando para clonar tu repositorio en tu máquina local:
-     git clone https://github.com/imontsedempsey/BaseDeDatosProyecto.git
-   Este comando descargará todos los archivos de tu repositorio en una carpeta llamada BaseDeDatosProyecto.
+     git clone https://github.com/imontsedempsey/sistema-gestion-pacientes.git
+   Este comando descargará todos los archivos de tu repositorio en una carpeta llamada sistema-gestion-pacientes.
 
 
 3. Instala los requisitos necesarios:
 
    Navega a la carpeta de tu proyecto:
-     cd BaseDeDatosProyecto
+     cd sistema-gestion-pacientes
    Luego, instala todas las dependencias listadas en el archivo requirements.txt ejecutando:
      pip install -r requirements.txt
    Esto descargará e instalará las bibliotecas necesarias para ejecutar tu aplicación.
